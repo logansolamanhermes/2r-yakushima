@@ -52,9 +52,9 @@ nav.main a:hover{border-color:var(--gold);opacity:1}
 .bookpill{background:var(--forest);color:var(--white);padding:12px 26px;border-radius:999px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;white-space:nowrap}
 header:not(.solid) .bookpill{background:var(--white);color:var(--forest2)}
 .burger{display:none;background:none;border:0;color:inherit;font-size:26px;cursor:pointer;line-height:1}
-.mobilemenu{display:none;position:fixed;inset:0;z-index:59;background:var(--forest2);color:var(--cream);padding:110px 8vw 40px}
+.mobilemenu{display:none;position:fixed;inset:0;z-index:59;background:var(--forest2);color:var(--cream);padding:100px 8vw 48px;overflow-y:auto;-webkit-overflow-scrolling:touch}
 .mobilemenu.open{display:block}
-.mobilemenu a{display:block;font-family:var(--serif);font-size:34px;padding:12px 0;border-bottom:1px solid rgba(247,242,232,.18)}
+.mobilemenu a{display:block;font-family:var(--serif);font-size:30px;padding:10px 0;border-bottom:1px solid rgba(247,242,232,.18)}
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--white);overflow:hidden}
 .hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);animation:herozoom 14s ease-out forwards}
@@ -144,6 +144,8 @@ footer a{display:block;padding:5px 0;font-size:15px}
 footer a:hover{color:var(--white)}
 .copy{border-top:1px solid rgba(247,242,232,.16);padding:22px 0 96px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:#93a18f}
 .mobilebook{display:none}
+.footlangs{display:flex;gap:10px;font-size:14px;letter-spacing:.2em;margin-top:22px;color:var(--cream)}
+.footlangs button{padding:8px 2px}
 /* reveal */
 .js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
 .js .rv.in{opacity:1;transform:none}
@@ -442,6 +444,11 @@ footer a:hover{color:var(--white)}
       <div>
         <div class="logo"><b>2R YAKUSHIMA</b><span>Refocus &amp; Re-energize</span></div>
         <p data-i18n="foot_p">A sanctuary to refocus &amp; re-energize, in Hirauchi, Yakushima — between ancient forest, hot springs and the sea.</p>
+        <div class="langs footlangs">
+          <button data-langbtn="en" class="on">EN</button><span>/</span>
+          <button data-langbtn="jp">JP</button><span>/</span>
+          <button data-langbtn="zh">中文</button>
+        </div>
       </div>
       <div><h4 data-i18n="foot_explore">Explore</h4>
         <a href="#vision" data-i18n="nav_vision">Vision</a><a href="#rooms" data-i18n="nav_rooms">Rooms</a>
