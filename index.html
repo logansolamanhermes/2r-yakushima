@@ -160,14 +160,12 @@ footer a:hover{color:var(--white)}
   .gal{grid-template-columns:repeat(2,1fr)}
   .mobilebook{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:55;background:var(--forest);color:var(--white);border-radius:999px;padding:16px;justify-content:center;font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;box-shadow:0 18px 40px rgba(18,38,28,.35)}
   .hero .inner{padding-bottom:132px}
-  header .bar{gap:10px;padding:14px 4vw}
+  header .bar{gap:10px;padding:14px 5vw}
   .logo span{display:none}
   .hright{gap:8px}
-  header .langs{display:flex;align-items:center;gap:2px;background:rgba(18,38,28,.55);backdrop-filter:blur(8px);border:1px solid rgba(247,242,232,.35);border-radius:999px;padding:6px 10px;font-size:12px}
-  header.solid .langs{background:rgba(18,38,28,.08);border-color:rgba(18,38,28,.18)}
-  header .langs button{padding:4px 3px;opacity:.75}
-  header .langs button.on{opacity:1}
-  .bookpill{padding:10px 16px;letter-spacing:.14em}
+  header .langs,header .bookpill{display:none}
+  .mobilemenu .langs{display:flex;gap:14px;font-size:16px;letter-spacing:.2em;margin-top:34px}
+  .mobilemenu .langs button{padding:10px 4px}
   .burger{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(18,38,28,.55);backdrop-filter:blur(8px);border:1px solid rgba(247,242,232,.35);font-size:22px}
   header.solid .burger{background:rgba(18,38,28,.08);border-color:rgba(18,38,28,.18)}
 }
@@ -471,8 +469,8 @@ document.documentElement.classList.add('js');
 const hdr=document.getElementById('hdr');
 addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>window.innerHeight*.72),{passive:true});
 const mmenu=document.getElementById('mmenu');
-document.getElementById('burger').onclick=()=>mmenu.classList.toggle('open');
-mmenu.querySelectorAll('a').forEach(a=>a.onclick=()=>mmenu.classList.remove('open'));
+const burger=document.getElementById('burger');burger.onclick=()=>{const o=mmenu.classList.toggle('open');burger.textContent=o?'✕':'☰';burger.setAttribute('aria-label',o?'Close menu':'Menu');};
+mmenu.querySelectorAll('a').forEach(a=>a.onclick=()=>{mmenu.classList.remove('open');burger.textContent='☰';});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg');
