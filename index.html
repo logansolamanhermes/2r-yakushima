@@ -160,7 +160,16 @@ footer a:hover{color:var(--white)}
   .gal{grid-template-columns:repeat(2,1fr)}
   .mobilebook{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:55;background:var(--forest);color:var(--white);border-radius:999px;padding:16px;justify-content:center;font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;box-shadow:0 18px 40px rgba(18,38,28,.35)}
   .hero .inner{padding-bottom:132px}
-  .langs{display:none}
+  header .bar{gap:10px;padding:14px 4vw}
+  .logo span{display:none}
+  .hright{gap:8px}
+  header .langs{display:flex;align-items:center;gap:2px;background:rgba(18,38,28,.55);backdrop-filter:blur(8px);border:1px solid rgba(247,242,232,.35);border-radius:999px;padding:6px 10px;font-size:12px}
+  header.solid .langs{background:rgba(18,38,28,.08);border-color:rgba(18,38,28,.18)}
+  header .langs button{padding:4px 3px;opacity:.75}
+  header .langs button.on{opacity:1}
+  .bookpill{padding:10px 16px;letter-spacing:.14em}
+  .burger{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(18,38,28,.55);backdrop-filter:blur(8px);border:1px solid rgba(247,242,232,.35);font-size:22px}
+  header.solid .burger{background:rgba(18,38,28,.08);border-color:rgba(18,38,28,.18)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
