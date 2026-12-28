@@ -4,7 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>2R Yakushima — A Sanctuary to Refocus &amp; Re-energize</title>
-<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://2r-yakushima.com/">
+<meta property="og:title" content="2R Yakushima — A Sanctuary to Refocus &amp; Re-energize">
+<meta property="og:description" content="A small nature and wellness retreat in Hirauchi, Yakushima — minimalist rooms, onsen, yoga and ancient cedar forest between mountains and sea.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://2r-yakushima.com/">
 <meta name="description" content="2R Yakushima is a small nature and wellness retreat in Hirauchi, Yakushima. Minimalist rooms of local wood and stone, onsen, yoga and ancient cedar forest between mountains and sea.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -549,6 +553,8 @@ function setLang(l){
   document.querySelectorAll('[data-langbtn]').forEach(b=>b.classList.toggle('on',b.dataset.langbtn===l));
 }
 document.querySelectorAll('[data-langbtn]').forEach(b=>b.onclick=()=>setLang(b.dataset.langbtn));
+const _q=new URLSearchParams(location.search).get('lang');
+if(_q==='jp'||_q==='zh')setLang(_q);
 </script>
 </body>
 </html>
