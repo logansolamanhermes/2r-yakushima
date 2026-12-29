@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://2r-yakushima.com/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://new.2r-yakushima.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://new.2r-yakushima.com/"/><xhtml:link rel="alternate" hreflang="ja" href="https://new.2r-yakushima.com/jp/"/><xhtml:link rel="alternate" hreflang="zh-Hant" href="https://new.2r-yakushima.com/zh/"/></url>
+<url><loc>https://new.2r-yakushima.com/jp/</loc><xhtml:link rel="alternate" hreflang="en" href="https://new.2r-yakushima.com/"/><xhtml:link rel="alternate" hreflang="ja" href="https://new.2r-yakushima.com/jp/"/><xhtml:link rel="alternate" hreflang="zh-Hant" href="https://new.2r-yakushima.com/zh/"/></url>
+<url><loc>https://new.2r-yakushima.com/zh/</loc><xhtml:link rel="alternate" hreflang="en" href="https://new.2r-yakushima.com/"/><xhtml:link rel="alternate" hreflang="ja" href="https://new.2r-yakushima.com/jp/"/><xhtml:link rel="alternate" hreflang="zh-Hant" href="https://new.2r-yakushima.com/zh/"/></url>
 </urlset>
